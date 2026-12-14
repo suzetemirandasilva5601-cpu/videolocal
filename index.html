@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VideoLocal — YouTube para MP4 e MP3</title><link rel="stylesheet" href="./style.css"><script src="./app.js" defer></script></head>
+<body>
+<header><a class="brand" href="./" aria-label="VideoLocal início"><span class="logo">↓</span>Video<span>Local</span></a><nav><a href="#como">Como funciona</a><button id="theme" aria-label="Alternar tema">☾</button></nav></header>
+<main>
+<section class="hero">
+<div class="eyebrow"><span></span> DO YOUTUBE PARA O SEU PC</div>
+<h1>O próximo play<br>pode ser <em>offline.</em></h1>
+<p class="intro">Baixe seus vídeos favoritos em MP4 ou salve só o áudio em MP3.<br>Cole o link, escolha a qualidade e leve com você.</p>
+<form id="search"><label for="url">Link do vídeo no YouTube</label><div class="inputrow"><span class="linkicon" aria-hidden="true">↗</span><input id="url" type="url" placeholder="https://www.youtube.com/watch?v=…" required autocomplete="off" spellcheck="false"><button class="primary" id="analyze" type="submit">Buscar vídeo <span aria-hidden="true">→</span></button></div></form>
+<div class="pills"><span>✓ Vídeo e áudio</span><span>✓ Sem cadastro</span><span>✓ Salvo no seu PC</span></div>
+<p id="notice" role="status" aria-live="polite">Verificando conexão local…</p>
+<div id="online" hidden><p>Esta é a prévia online da interface. Para baixar vídeos, abra o aplicativo no seu PC.</p><a class="primary" href="http://127.0.0.1:8787/">Abrir versão local →</a><p>Se não abrir, baixe o projeto no GitHub, extraia a pasta e execute <strong>Iniciar.cmd</strong>. Os requisitos estão no README.</p><a href="https://github.com/suzetemirandasilva5601-cpu/videolocal#readme">Ver projeto e instruções ↗</a></div>
+</section>
+<section id="result" class="result" hidden aria-label="Opções de download">
+<div class="preview"><img id="thumbnail" alt="Miniatura do vídeo" referrerpolicy="no-referrer"><span id="duration"></span></div>
+<div class="videoDetails"><p class="eyebrow">PRONTO PARA BAIXAR</p><h2 id="title"></h2><p id="channel"></p><div class="tabs" role="group" aria-label="Tipo de arquivo"><button id="videoTab" aria-pressed="true">Vídeo · MP4</button><button id="audioTab" aria-pressed="false">Áudio · MP3</button></div><div class="downloadrow"><label for="format" class="sr">Qualidade do arquivo</label><select id="format"></select><button id="download" class="primary">Baixar arquivo ↓</button></div></div>
+<div id="progressArea" hidden><div class="progresshead"><span id="progressText" role="status" aria-live="polite"></span><b id="percentage">0%</b></div><progress id="progress" max="100" value="0"></progress><div id="finished" hidden><a id="save" class="primary">Salvar uma cópia pelo navegador ↓</a><p>O arquivo já está na pasta <strong>VideoLocal / downloads</strong>. Este botão salva uma cópia na pasta de downloads do navegador.</p></div></div>
+</section>
+<section class="steps" id="como"><div class="sectionintro"><p class="eyebrow">TRÊS PASSOS. UM ARQUIVO.</p><h2>Do link ao download.</h2></div><div class="stepgrid"><article><span class="num">01</span><h3>Cole o link</h3><p>Abra o vídeo no YouTube, copie o endereço e cole no campo acima.</p></article><article><span class="num">02</span><h3>Escolha o formato</h3><p>Selecione MP4 para assistir ou MP3 para ouvir. Escolha a qualidade disponível.</p></article><article><span class="num">03</span><h3>Guarde com você</h3><p>Acompanhe o progresso. Ao terminar, seu arquivo estará salvo neste computador.</p></article></div></section>
+<section class="faq"><h2>Antes de apertar o play.</h2><details><summary>Onde meus arquivos ficam salvos?</summary><p>Na pasta downloads dentro de VideoLocal. Cada download tem sua própria pasta. Você também pode salvar uma cópia pelo navegador.</p></details><details><summary>Quais links posso usar?</summary><p>Links de vídeos públicos e Shorts do YouTube. Use vídeos seus ou para os quais tenha autorização de download.</p></details><details><summary>Posso escolher a qualidade?</summary><p>Sim. A lista mostra limites de resolução disponíveis para MP4 e opções de MP3. A resolução final depende do vídeo original. MP3 é convertido do áudio disponível, sem aumentar a qualidade original.</p></details><details><summary>Por que algum vídeo pode falhar?</summary><p>Vídeos privados, transmissões ao vivo e conteúdos que exigem autenticação não são suportados. O YouTube também pode limitar o acesso pela sua conexão. A página mostra o erro para você tentar novamente.</p></details><details><summary>Como abro novamente?</summary><p>Execute Iniciar.cmd na pasta VideoLocal. O servidor funciona enquanto o processo estiver aberto. Para encerrar, feche o processo com Ctrl+C.</p></details></section>
+</main>
+<footer><a class="brand" href="./">Video<span>Local</span></a><p>Feito para ficar com você.</p><span>Downloads pessoais autorizados.</span></footer>
+</body></html>
